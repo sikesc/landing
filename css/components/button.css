@@ -1,0 +1,17 @@
+.btn-green {
+  padding: 18px 30px;
+  color: white;
+  background-color: #1EDD88;
+  opacity: 1;
+  border-radius: 40px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn-green:hover {
+  background-color: #117749;
+}
+
+.btn-green:focus {
+  background-color: #117749;
+}

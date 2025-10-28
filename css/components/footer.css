@@ -1,0 +1,18 @@
+.footer {
+  background-position: cover;
+  background-color: #2C2B2B;
+  text-align: center;
+  padding: 60px;
+}
+
+.footer-container p {
+  color: rgb(125, 123, 123);
+  margin-bottom: 16px;
+}
+
+.icon-links a {
+  color: #1EDD88;
+  display: inline;
+  font-size: 30px;
+  padding: 6px;
+}

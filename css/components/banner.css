@@ -1,0 +1,23 @@
+.banner {
+  background-size: cover;
+  background-position: center;
+  padding: 175px;
+  ;
+}
+
+.container {
+  width: 900px;
+  margin: auto;
+}
+
+.container h1, .container p {
+  color: white;
+  background-color: rgb(30, 30, 30);
+  width: fit-content;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.container h1 {
+  margin-bottom: 0;
+}
